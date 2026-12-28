@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="POSSE Z">
+<meta name="theme-color" content="#141a30">
+<title>POSSE Z — A Batalha pelo Planalto</title>
+<meta name="description" content="Defenda a posse dos zumbis neste jogo de estratégia direto no navegador.">
+<meta property="og:title" content="POSSE Z — A Batalha pelo Planalto">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://viniciusrs-ai.github.io/posse-z/">
+<meta property="og:image" content="https://viniciusrs-ai.github.io/posse-z/previa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Defenda a posse dos zumbis neste jogo de estratégia direto no navegador.">
+<style>html,body{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;background:#141a30;height:100%;margin:0;overflow:hidden}#palco{transform-origin:0 0;background:#141a30;width:100%;height:100%;position:fixed;top:0;left:0;overflow:hidden}#jogo{position:absolute;top:0;bottom:0;left:0;right:0}#jogo canvas{display:block;position:absolute}:root{--esq:env(safe-area-inset-left,0px);--dir:env(safe-area-inset-right,0px);--topo:env(safe-area-inset-top,0px);--base:env(safe-area-inset-bottom,0px)}#carregando{box-sizing:border-box;text-align:center;color:#fff4dc;background:#141a30;flex-direction:column;justify-content:center;align-items:center;gap:18px;padding:24px;font:900 20px/1.4 Arial Black,Impact,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;display:flex;position:absolute;top:0;bottom:0;left:0;right:0}#carregando b{font-size:44px;line-height:1}#carregando em{font-style:normal}#carregando.pronto{cursor:pointer}#carregando.pronto span{display:none}#carregando.pronto em{color:#1b1a30;background:#ffc83d;border-radius:16px;padding:14px 30px}#carregando small{color:#b9c3e6;max-width:520px;margin-top:14px;font:600 14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}#carregando i{color:#e2352f;font-style:normal}#carregando span{background:linear-gradient(90deg,#343c5c 35%,#ffc83d 50%,#343c5c 65%) 0/300% 100%;border-radius:5px;width:180px;height:10px;animation:1.4s linear infinite anda}@keyframes anda{0%{background-position:100% 0}to{background-position:0 0}}@media (prefers-reduced-motion:reduce){#carregando span{animation:none}}</style>
+  <script type="module" crossorigin src="./assets/index-D1lMIcGg.js"></script>
+</head>
+<body>
+<div id="palco">
+<div id="jogo"></div>
+<div id="carregando" role="status"><b>POSSE <i>Z</i></b><span></span><em>Carregando…</em>
+<small>Sátira política. Jogo de esquerda, feito por gente de esquerda, para gente de esquerda. Sem ligação com partido ou candidato.<br><br>Desenvolvido por Vinícius Ribeiro e Thiago Teixeira</small></div>
+</div>
+<script>
+// Se algo impedir a abertura, a tela diz o que houve em vez de ficar parada.
+(function(){var d=document,falha=function(m){var a=d.getElementById('carregando');if(!a||a.className)return;a.querySelector('span').style.display='none';
+a.querySelector('em').textContent='Não abriu neste aparelho. Atualize o navegador ou tente no Chrome ou no Safari. ('+String(m).slice(0,90)+')'};
+addEventListener('error',function(e){if(e.message)falha(e.message);else if(e.target&&e.target.tagName==='SCRIPT')falha('o jogo não chegou, confira a internet')},true);
+addEventListener('unhandledrejection',function(e){falha(e.reason&&e.reason.message||e.reason)});
+if(!('noModule' in d.createElement('script')))falha('navegador antigo')})();
+</script>
+</body>
+</html>
